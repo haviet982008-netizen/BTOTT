@@ -1,0 +1,22 @@
+Họ tên: [Họ và tên]
+Mã sinh viên: [MSSV]
+Lớp: [Lớp]
+Mã đề A
+
+Câu 1
+Trang có chữ nhưng mất màu vì trình duyệt không tìm thấy tệp stylesheet (yêu cầu /style.css trả 404). Đường dẫn trong `<link rel="stylesheet" href="style.css">` là tương đối và thiếu thư mục `css/`, nên tệp CSS không được tải.
+Viết lại dòng: <link rel="stylesheet" href="css/style.css">
+Nếu chỉ sửa màu trong tab Elements rồi tải lại, màu sẽ không còn vì sự thay đổi trong DevTools chỉ tạm thời trên trình duyệt.
+Muốn lưu lâu dài, sửa trong tệp css/style.css (hoặc sửa lại dòng <link> trong index.html), sau đó lưu tệp.
+
+Câu 2
+Trạng thái ban đầu: input id="q" không có thuộc tính name nên không gửi; radio buoi=sang được chọn; checkbox tang không được chọn.
+Đường dẫn khi bấm Tìm (giữ nguyên): /tim?buoi=sang
+Sửa HTML: <label for="q">Từ khóa</label> và <input id="q" name="q" value="anh pho">
+Đường dẫn sau sửa (dấu + cho khoảng trắng): /tim?q=anh+pho&buoi=sang
+Ô đánh dấu (checkbox tang) không có trong dữ liệu vì nó không được chọn (không có thuộc tính checked), trình duyệt chỉ gửi dữ liệu của các điều khiển được chọn/checked.
+
+Câu 3
+Chữ A có màu teal. Chữ B có màu purple.
+Vì selector class .note có độ ưu tiên (specificity) cao hơn selector phần tử p, nên A áp dụng màu teal; B chỉ khớp với quy tắc p nên màu purple.
+Thêm quy tắc CSS vào cuối tệp: .note { color: navy; }

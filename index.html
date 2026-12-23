@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chụp ảnh phố | Xưởng Nâu</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        
+        <nav>
+            <p>Xưởng nâu <a href="#">Đăng kí</a></p>
+        </nav>
+    </header>
+    <main>
+        <h1 id="Tieu-de-lon">Chụp ảnh phố </h1>
+        <img src="images/cam.svg" alt="Ảnh minh họa" width="300"> 
+        <p>Ánh sáng và góc máy.<strong id="Thong-bao-quan-trong">Chỉ còn 8 chỗ.</strong></p>
+        <ul>
+            <li>Chụp ngược sáng</li>
+            <li>Bố cục đường phố</li>
+        </ul>
+        <h2 id="Tieu-de-nho">Lịch học</h2>
+        <table border=1 >
+            <thead>
+                <tr class="Tieu-de-bang">
+                    <th>Ca</th>
+                    <th>Giờ</th>
+                   
+                </tr>
+            </thead>
+            <tbody>
+                <tr class="Noi-dung-bang">
+                    <td>Sáng</td>
+                    <td>08:00</td>
+                </tr>
+                <tr class="Noi-dung-bang">
+                    <td>Chiều</td>
+                    <td>14:00</td>
+                   
+                </tr>
+            </tbody>
+        </table>
+        <h2 id="Tieu-de-nho">Đăng kí</h2>
+        <form action="/dang-ki" method="post">
+            <div>
+            <label for="name">Họ và tên:</label>
+            <input type="text" id="name" name="ten" required>
+            </div>
+            <br>
+            <div>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required><br><br>
+            </div>
+           <div>
+            <label for="session">Chọn ca học:</label>
+            <select id="session" name="ca" required>
+               
+                <option value="sang">Sáng </option>
+                <option value="chieu">Chiều </option>
+            </select>
+            </div>
+            <br>
+
+            <button id="Xac-nhan" type="submit">Giữ chỗ</button>
+        </form>
+    </main>
+    <footer>
+        <p>Liên hệ Xưởng Nâu tại sảnh B.</p>
+    </footer>
+</body>
+</html>
